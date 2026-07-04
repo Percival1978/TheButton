@@ -1,0 +1,53 @@
+/* Reset default margin/padding so we have full control */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4da3ff, #2f6bff);
+  font-family: sans-serif;
+  padding: 24px;
+}
+
+.game-shell {
+  max-width: 480px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  padding: 32px;
+  text-align: center;
+}
+
+#gameTitle {
+  margin-bottom: 12px;
+  color: #23395d;
+}
+
+#story {
+  margin-bottom: 24px;
+  color: #4c5b73;
+  line-height: 1.6;
+}
+
+#myButton {
+  padding: 16px 32px;
+  font-size: 18px;
+  border: none;
+  border-radius: 999px;
+  background-color: #6c5ce7;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+#myButton:hover {
+  background-color: #5a4bd6;
+  transform: translateY(-2px);
+}
